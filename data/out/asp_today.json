@@ -1,12 +1,7 @@
 {
  "source": "NYC 311 Public API",
- "fetched_at": "2026-12-22 22:36 UTC",
+ "fetched_at": "2026-12-23 16:56 UTC",
  "days": [
-  {
-   "date": "2026-12-22",
-   "status": "IN EFFECT",
-   "details": "Alternate side parking and meters are in effect."
-  },
   {
    "date": "2026-12-23",
    "status": "IN EFFECT",
@@ -16,6 +11,11 @@
    "date": "2026-12-24",
    "status": "IN EFFECT",
    "details": "Alternate side parking and meters are in effect."
+  },
+  {
+   "date": "2026-12-25",
+   "status": "SUSPENDED",
+   "details": "Alternate side parking and meters are suspended for Christmas Day."
   }
  ]
 }
